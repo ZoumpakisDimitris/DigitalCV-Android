@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView style="@style/Cv.Body" android:text="@string/quiz_intro" />
+        <TextView style="@style/Cv.ItemTitle" android:text="@string/q_focus" />
+        <RadioGroup
+            android:id="@+id/rgFocus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <RadioButton
+                android:id="@+id/rbCyber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cybersecurity" />
+            <RadioButton
+                android:id="@+id/rbSoftware"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/software_engineering" />
+            <RadioButton
+                android:id="@+id/rbNetworking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/networking" />
+        </RadioGroup>
+        <TextView style="@style/Cv.ItemTitle" android:text="@string/q_stack" />
+        <RadioGroup
+            android:id="@+id/rgStack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <RadioButton
+                android:id="@+id/rbDotnet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/stack_dotnet" />
+            <RadioButton
+                android:id="@+id/rbSpring"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/stack_spring" />
+            <RadioButton
+                android:id="@+id/rbNode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/stack_node" />
+        </RadioGroup>
+        <TextView style="@style/Cv.ItemTitle" android:text="@string/q_next" />
+        <RadioGroup
+            android:id="@+id/rgNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <RadioButton
+                android:id="@+id/rbArchitect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/solutions_architect" />
+            <RadioButton
+                android:id="@+id/rbSecurity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/platform_security" />
+            <RadioButton
+                android:id="@+id/rbProduct"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/product_management" />
+        </RadioGroup>
+        <Button
+            android:id="@+id/btnSubmitQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="@string/submit_quiz" />
+        <TextView
+            android:id="@+id/tvResult"
+            style="@style/Cv.ItemTitle"
+            android:accessibilityLiveRegion="polite" />
+    </LinearLayout>
+</ScrollView>

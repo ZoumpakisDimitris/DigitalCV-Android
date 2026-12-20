@@ -1,0 +1,38 @@
+<resources>
+    <style name="Cv" />
+
+    <style name="Cv.Circle" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Cv.Text" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Cv.Title" parent="Cv.Text">
+        <item name="android:textAppearance">?attr/textAppearanceHeadlineMedium</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+
+    <style name="Cv.Section" parent="Cv.Text">
+        <item name="android:textAppearance">?attr/textAppearanceTitleLarge</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Cv.ItemTitle" parent="Cv.Text">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <style name="Cv.Meta" parent="Cv.Text">
+        <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Cv.Body" parent="Cv.Text">
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+</resources>

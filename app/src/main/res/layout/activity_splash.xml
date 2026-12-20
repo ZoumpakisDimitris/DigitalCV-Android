@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="@string/photo_description"
+            android:scaleType="centerCrop"
+            android:src="@drawable/profile_pic"
+            app:shapeAppearanceOverlay="@style/Cv.Circle" />
+        <TextView style="@style/Cv.Title" android:text="@string/full_name" android:textAlignment="center" />
+        <TextView style="@style/Cv.Body" android:text="@string/my_digital_cv" android:textAlignment="center" />
+    </LinearLayout>
+</ScrollView>
